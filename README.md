@@ -1,5 +1,10 @@
 # EXP-1
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
+| **Name:** | BALAJI P | **Reg. No.:** | 26007368 |
+|---|---|---|---|
+| **Date:** | 15/11/2026 | **Batch / Section:** | 19EE305 |
+
+---
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
 b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
